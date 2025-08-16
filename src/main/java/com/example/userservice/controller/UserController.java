@@ -14,7 +14,6 @@ public class UserController {
    private IUserService userService;
     public UserController(IUserService userService1) {
         this.userService = userService1;
-
     }
     @PostMapping("/signup")
     public UserDto signUp(@RequestBody SignUpRequestDto signUpRequestDto) {

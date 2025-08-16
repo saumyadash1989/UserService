@@ -11,3 +11,4 @@ public class BcryptPasswordEncoderConfiguration {
         return new BCryptPasswordEncoder();
     }
 }
+
