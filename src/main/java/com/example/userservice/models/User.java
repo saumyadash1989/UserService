@@ -18,6 +18,7 @@ public class User extends BaseModel {
     private List<Role> roles;
     private String email;
     private String password;
+
     public static UserDto from(User user){
         if(user==null){
             return null;

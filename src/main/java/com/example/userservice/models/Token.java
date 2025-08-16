@@ -17,4 +17,5 @@ public class Token extends BaseModel {
     @ManyToOne
     private User user;
     Date expiryDate;
+
 }

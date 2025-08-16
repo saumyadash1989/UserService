@@ -14,4 +14,5 @@ public class Role extends BaseModel {
     private List<User> users;
     private String role;
 
+
 }

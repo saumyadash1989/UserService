@@ -20,4 +20,5 @@ public class BaseModel {
     private Date createdAt;
     private int   deleteStatus;
 
+
 }

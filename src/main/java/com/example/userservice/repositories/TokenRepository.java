@@ -10,6 +10,7 @@ import java.util.Optional;
 public interface TokenRepository extends JpaRepository<Token, Long> {
     Token save(Token token);
     Optional<Token> findByToken(String token);
+
       Optional<Token> findByTokenAndDeleteStatusAndExpiryDateGreaterThan(String token,int deleteStatus ,Date date);
 }
 

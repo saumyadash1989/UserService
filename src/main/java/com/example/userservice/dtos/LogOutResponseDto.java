@@ -8,4 +8,5 @@ import lombok.Setter;
 public class LogOutResponseDto {
     private String token;
     private String message;
+
 }

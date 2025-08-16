@@ -8,6 +8,5 @@ import lombok.Setter;
 public class LoginResponseDto {
 
     private String message;
-
     private String token;
 }
